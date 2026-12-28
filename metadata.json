@@ -1,0 +1,6 @@
+{
+  "name": "AutoPost Multiofertas",
+  "description": "Plataforma SaaS para automatizar a divulgação de ofertas e produtos de afiliados em grupos de WhatsApp e canais do Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
